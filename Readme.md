@@ -1,6 +1,8 @@
 # MOSCAP C-V Model
 
-A modular MATLAB framework for simulating MOS capacitor C-V characteristics with surface-potential physics, Si and 4H-SiC material support, and non-ideal effects such as interface traps, border traps, poly depletion, and series resistance.
+A modular MATLAB framework for simulating MOS capacitor C-V characteristics with surface-potential physics, Si and 4H-SiC material support, and non-ideal effects such as interface traps, border traps, poly depletion, and series resistance. 
+
+More at IEEE: [ieeexplore.ieee.org/abstract/document/11815299](https://ieeexplore.ieee.org/abstract/document/11815299)
 
 ## What It Does
 
@@ -196,6 +198,7 @@ C_V/
 ## Authors
 
 
+
 ##### **Cite Text**
 
 ```
@@ -212,8 +215,12 @@ C_V/
   },
   title     = {Surface-Potential-Based Modeling of MOS Capacitors Including Non-Ideal Effects for SiC CMOS Processes},
   booktitle = {2026 IEEE 13th Workshop on Wide Bandgap Power Devices and Applications (WiPDA)},
+  address   = {Burlington, VT, USA},
   year      = {2026},
-  publisher = {IEEE}
+  publisher = {IEEE},
+  pages     = {1--6},
+  doi       = {10.1109/WiPDA68519.2026.11815299},
+  keywords  = {Modeling, Silicon carbide, Capacitance, Surfaces, Equations, Printing, Visualization, Voltage, Measurement, Low voltage, Silicon Carbide, Surface Potential, Compact Model, MOSCAP, Interface Trap Charge, 4H SiC, PDK, CMOS}
 }
 ```
 
